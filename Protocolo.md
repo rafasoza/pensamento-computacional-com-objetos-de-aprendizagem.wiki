@@ -18,24 +18,24 @@ Identificar como Objetos de Aprendizagem (OA) estão sendo usados no esforço de
 A string utilizada para a pesquisa foi composta dos termos “pensamento computacional” OR “computational thinking” aplicada ao título dos artigos e o termo “fundamental” aplicado no resumo dos artigos.
 
 **Critérios de inclusão:**
-Artigos em português e inglês
-Artigos primários
-Artigos revisados por pares
-Artigos publicados entre 2019, inclusive e 2023, inclusive
+* Artigos em português e inglês
+* Artigos primários
+* Artigos revisados por pares
+* Artigos publicados entre 2019, inclusive e 2023, inclusive
 
 **Critérios de exclusão:**
-Artigos de RSL
-Artigos redundantes de mesma autoria
-Artigos resumidos, livros e relatórios técnicos
-Estudos secundários
-Investigação sem experimentação no contexto de ensino-aprendizagem
-Relatos de pesquisas em andamento
-Recursos didáticos que não se enquadram no conceito de OA
+* Artigos de RSL
+* Artigos redundantes de mesma autoria
+* Artigos resumidos, livros e relatórios técnicos
+* Estudos secundários
+* Investigação sem experimentação no contexto de ensino-aprendizagem
+* Relatos de pesquisas em andamento
+* Recursos didáticos que não se enquadram no conceito de OA
 
 **Critérios para análise de qualidade:**
-C1) A intenção pedagógica é explícita e direcionada para uso do OA aplicado ao ensino do PC? 
-C2) Propõe sequência didática ou outra atividade sistematizada para o ensino de pensamento computacional?
-C3) Possui metodologia de aplicação da atividade ou sequência proposta?
-C4) Possui metodologia de avaliação dos resultados da atividade ou sequência proposta?
-C5) Coleta dados?
-C6) Valida os resultados?
+* C1) A intenção pedagógica é explícita e direcionada para uso do OA aplicado ao ensino do PC? 
+* C2) Propõe sequência didática ou outra atividade sistematizada para o ensino de pensamento computacional?
+* C3) Possui metodologia de aplicação da atividade ou sequência proposta?
+* C4) Possui metodologia de avaliação dos resultados da atividade ou sequência proposta?
+* C5) Coleta dados?
+* C6) Valida os resultados?
