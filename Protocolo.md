@@ -44,23 +44,25 @@ A string utilizada para a pesquisa foi composta dos termos “pensamento computa
 
 | Estudo  | Título do artigo | Autoria  | Repositório  | Tipo de pesquisa  | Nível de Ensino  | Rede de Ensino  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E01      | Análise dos Resultados de um Estudo de Caso Aplicando Pensamento Computacional no Ensino Fundamental com Foco na Produção de Algoritmos  | Luciana P. de Araújo Kohler, Mauro M. Mattos, Maurício Capobianco Lopes, Leonardo Fronza, Heitor Ugarte Calvet da Silveira, Guilherme Fibrantz, Vítor Lourenço da Rosa, Lucas Hong Lae Son  | CBIE 2021; WIE 2021  | Aplicada; Descritiva, sendo os alunos participantes dos encontros os objetos de estudo; Mista (quali-quantitativa); Pesquisa de campo  | EF – I  | Pública  |
+|      E02      | Desenvolvendo o Pensamento Computacional no Ensino Fundamental com o uso do Scratch  | Sivaldo Joaquim de Santana, Wilk Oliveira  | CBIE 2019; WIE 2019  | Métodos mistos (quantitativo e qualitativo)  | EF – II  | Pública  |
+|      E03      | Estimulando o Pensamento Computacional a partir da Computação Desplugada: Uma Abordagem para Meninas do Ensino Fundamental  | Maria Luísa R. Guimarães, Priscila R. de Oliveira, Anna Julia de A. Lucas, Alessandreia Marta de Oliveira, Barbara de M Quintela  | CBIE 2023  | Revisão bibliográfica; Abordagem interdisciplinar e prática  | EF  | Pública  |
+|      E04      | Estimular o Pensamento Computacional através da Computação desplugada aos alunos do Ensino Fundamental  | Alexandre D. Lopes, Andréa G. R. Ohashi  | CBIE 2019; WIE 2019  | Estudo de caso  | EF (4º, 5º e 6º anos)  | Pública  |
+|      E05      | Formação Continuada de Professores do Ensino Fundamental em Pensamento Computacional   | Graziela Ferreira Guarda, Sérgio Crespo Coelho da Silva Pint  | Renote  | Quantitativa de caráter exploratório, adotando-se o procedimento de pesquisa survey  | EF  | Pública  |
+|      E06      | JOGLOG – Jogos de Raciocínio Lógico para Alunos doEnsino Fundamental: Um Estudo de Caso Utilizando
+Gamification e Pensamento Computacional
+  | Odair Moreira de Souza  | CBIE 2019; WIE 2019  | Estudo de caso; Revisão bibliográfica  | EF  | Pública e privada  |
+|      E07      | Jogo de RPG para o Desenvolvimento de Habilidades do Pensamento Computacional no Ensino Fundamental  | Placida Oliveira, Jonnhy Marques, Simone Cavalheiro, Luciana Foss, Renata Reiser, Andre Du Bois, Clause Piana, Ana Rita Mazzini  | WIE 2021  | Estudo de caso  | EF  | Pública  |
+|      E08      | Jogo de RPG para o Desenvolvimento de Habilidades do Pensamento Computacional no Ensino Fundamental  | Guilherme Berghann Bach, Patrícia Kayser Vargas Mangan, Aline Duarte Riva  | ERCOMP-RS  | Quantitativa; Exploratória; Aplicada; Estudo de caso  | EF  | Pública  |
+|      E09      | Material didático para apoio ao ensino Pensamento Computacional nos anos iniciais do Ensino Fundamental: parceria universidade-escola  | Lucia Giraffa, Margarete F. Santos  | CBIE 2023  | Paradigma fenomenológico; Qualitativo; Exploratório; Estudo de caso   | EI; EF   | Pública  |
+|      E10      | O Ensino do Pensamento Computacional nas séries iniciais do Ensino Fundamental: investigando a percepção docente  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E11      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E12      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E13      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E14      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E15      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E16      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E17      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|      E18      | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 
