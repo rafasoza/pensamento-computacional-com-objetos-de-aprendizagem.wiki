@@ -39,3 +39,14 @@ A string utilizada para a pesquisa foi composta dos termos “pensamento computa
 * C4) Possui metodologia de avaliação dos resultados da atividade ou sequência proposta?
 * C5) Coleta dados?
 * C6) Valida os resultados?
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+**Tabela de extração:**
+
+
+
+
