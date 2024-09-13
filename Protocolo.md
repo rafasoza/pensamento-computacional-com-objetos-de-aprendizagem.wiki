@@ -40,6 +40,27 @@ A string utilizada para a pesquisa foi composta dos termos “pensamento computa
 * C5) Coleta dados?
 * C6) Valida os resultados?
 
+| Estudo |  C1  |  C2  |  C3  |  C4  |  C5  |  C6  |
+| ------ | ---- | ---- | ---- | ---- | ---- | ---- |
+|   E01  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  | 
+|   E02  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E03  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E04  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E05  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E06  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E07  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E08  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E09  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E10  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E11  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E12  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E13  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E14  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E15  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E16  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E17  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  |
+|   E18  | SIM  | SIM  | SIM  | SIM  | SIM  | SIM  | 
+
 **Tabela de extração:**
 
 | Estudo  | Título do artigo | Autoria  | Repositório  | Tipo de pesquisa  | Nível de Ensino  | Rede de Ensino  |
